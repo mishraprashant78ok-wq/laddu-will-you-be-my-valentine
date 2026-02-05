@@ -1,0 +1,42 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My Valentine?</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body onclick="startMusic()">
+
+<!-- Floating hearts -->
+<div class="hearts"></div>
+
+<!-- Golden glow -->
+<div class="golden-glow"></div>
+
+<!-- Background music -->
+<audio id="bgMusic" loop>
+    <source src="love.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+    <!-- IMAGE (MATCHES YOUR FILE NAME) -->
+    <div class="image_container">
+        <img src="pic1.jpeg" alt="My Photo">
+    </div>
+
+    <h1>Will you be my Valentine?</h1>
+
+    <div class="buttons">
+        <button class="yes-button" onclick="handleYesClick()">Yes</button>
+        <button class="no-button" onclick="handleNoClick()">No 😳</button>
+    </div>
+
+    <!-- Typing love text -->
+    <div class="love-text" id="loveText"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
